@@ -1,4 +1,3 @@
-JobChain is a decentralized autonomous organization (DAO) that facilitates verified employer-worker matching on the Stacks blockchain. The system enables transparent job posting, application processing, and reputation management through smart contracts.
 
 ## 🚀 Features
 
